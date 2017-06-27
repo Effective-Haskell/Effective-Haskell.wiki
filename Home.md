@@ -2,7 +2,8 @@ Effective Haskell 製作Wiki
 =========================
 
 Effective Haskellに関する調査結果，成果などをまとめるWikiです．  
-Wikiに書く前にSlackかIssueでその項目が本当に必要か十二分に議論しましょう． 
+Wikiに書く前にSlackかIssueでその項目が本当に必要か十二分に議論しましょう．   
+外部の方で質問のある方はeffective.haskell@gmail.comにお願いします．
 
 ルール＆進行方法
 --------------
