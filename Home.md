@@ -24,7 +24,7 @@ Wikiに書く前にSlackかIssueでその項目が本当に必要か十二分に
 
 * [Effective-fooの概要]()
 * [既存Haskell本の内容]()
-* [コンテンツ案]()
+* [コンテンツ案](https://github.com/Effective-Haskell/Effective-Haskell/wiki/Contents)
 * [目次案]()
 
 
