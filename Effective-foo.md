@@ -1,5 +1,6 @@
-# Effective-fooの調査
-Effective-fooの調査に関して以下に纏めます.
+# Effective-fooの概要
+
+Effective-fooの概要に関して以下に纏めます.
 
 ## Effective C++
 
